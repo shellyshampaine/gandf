@@ -4,7 +4,7 @@ A funny high school project developed in 2019 for learning Python. Back in the d
 
 ![Screenshot of the game](images/image.png)
 
-Use `A W D` to control the beige dude and s to shoot. Use `J I L` to control the blude dude and escape. 
+Use `A W D` to control the beige dude and s to shoot. Use `J I L` to control the blue dude and escape. 
 
 ## How to launch
 
