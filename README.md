@@ -2,6 +2,10 @@
 
 A funny high school project developed in 2019 for learning Python. Back in the days of no AI and pure enthusiasm ... 
 
+![Screenshot of the game](images/image.png)
+
+Use `A W D` to control the beige dude and s to shoot. Use `J I L` to control the blude dude and escape. 
+
 ## How to launch
 
 1. Install [Python 3](https://www.python.org/downloads/) (3.13 recommended).
